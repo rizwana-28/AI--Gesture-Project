@@ -130,29 +130,6 @@ The broader vision is to develop an intelligent, touch-free interaction system t
 
 *Additional gestures are being tested and may require tuning for different hand orientations and camera conditions.*
 
-## 📸 Project Screenshots
-
-### 1. Real-Time Hand Tracking
-
-![Hand Tracking](screenshots/hand_tracking.png)
-
-### 2. Open Palm Recognition
-
-![Open Palm](screenshots/open_palm.png)
-
-### 3. Victory Gesture Recognition
-
-![Victory Gesture](screenshots/victory.png)
-
-### 4. Fist Recognition
-
-![Fist](screenshots/fist.png)
-
-### 5. Thumbs Up Recognition
-
-![Thumbs Up](screenshots/thumbs_up.png)
-
-*Replace these image paths with your actual screenshots. Remove any screenshot section for which you do not yet have an image.*
 
 ## 📂 Project Structure
 
@@ -253,15 +230,6 @@ This project demonstrates practical application of:
 - Webcam integration.
 - Git and GitHub version control.
 - Modular project development.
-
-## 👩‍💻 About the Developer
-
-**Rizwana Pathikonda**
-
-B.Tech – Computer Science and Engineering  
-Aspiring AI/ML Engineer
-
-Interested in Artificial Intelligence, Machine Learning, Computer Vision, and building practical AI-powered applications.
 
 **GitHub:** [rizwana-28](https://github.com/rizwana-28)
 
