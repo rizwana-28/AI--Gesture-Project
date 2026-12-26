@@ -1,9 +1,9 @@
-
 import cv2
 from deepface import DeepFace
 
 # Start webcam
 cap = cv2.VideoCapture(0)
+
 
 if not cap.isOpened():
     print("Error: Could not access webcam.")
@@ -49,6 +49,7 @@ while True:
         emotion = face.get("dominant_emotion", "Unknown")
         confidence = face.get("emotion", {}).get(emotion, 0)
 
+        
         if w > 0 and h > 0:
             cv2.rectangle(
                 frame, (x, y), (x + w, y + h),
